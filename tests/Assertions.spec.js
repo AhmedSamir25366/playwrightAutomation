@@ -7,7 +7,7 @@ test('AssertionsTest', async ({page})=>{
     // open app url
     await page.goto('https://demo.nopcommerce.com/register?returnUrl=%2F');
 
-    // Assertions
+    //
 
     //1) check URL of the Page
     await expect(page).toHaveURL('https://demo.nopcommerce.com/register?returnUrl=%2F'); // URL 
